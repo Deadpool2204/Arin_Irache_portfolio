@@ -8,7 +8,7 @@ export const personalInfo = {
   github: "https://github.com/Deadpool2204",
   linkedin: "https://www.linkedin.com/in/arin-irache-0aa9b9322",
   portfolioUrl: "https://deadpool2204.github.io/My_Portfolio/",
-  resumePath: "/Arin irache.pdf",
+  resumePath: "/Arin_Irache_Junior_Full_Stack_Developer_Resume.pdf",
   summary: `B.Tech Computer Science graduate specializing in Python development, machine learning, and full-stack web engineering. Experienced in building REST APIs with FastAPI, training and evaluating ML models with Scikit-learn, and developing responsive web applications using PHP, JavaScript, and the MERN stack. Adept at translating business requirements into scalable, well-tested software solutions.`,
   availabilityStatus: "Available for Full-time Roles & Projects"
 };
